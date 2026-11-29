@@ -1,0 +1,27 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="Christmas Rush"
+run/main_scene="res://scenes/title.tscn"
+config/features=PackedStringArray("4.7")
+
+[autoload]
+
+InputSetup="*res://scripts/input_setup.gd"
+GameState="*res://scripts/game_state.gd"
+UI="*res://scripts/ui.gd"
+Sfx="*res://scripts/audio.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="viewport"
+window/stretch/scale_mode="integer"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+2d/snap/snap_2d_transforms_to_pixel=true

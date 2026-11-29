@@ -1,0 +1,119 @@
+{
+  "version": "1.0.0",
+  "name": "The Grinch's Cursed Village",
+  "exportDate": "2026-11-28T22:31:07.146288Z",
+  "engine": "pixellab-map-editor",
+  "mapConfig": {
+    "tileSize": 32,
+    "dimensions": {
+      "width": 72,
+      "height": 17,
+      "pixelWidth": 2304,
+      "pixelHeight": 544
+    },
+    "boundingBox": {
+      "maxX": 71,
+      "maxY": 23,
+      "minX": 0,
+      "minY": 7
+    }
+  },
+  "terrains": [
+    {
+      "id": 3,
+      "name": "glowing lime green magical moss and icy dark emerald crystal crust",
+      "color": "#9ca3af",
+      "baseTileId": "df992e6b-38e8-4dcb-9e74-52f00365270a",
+      "walkable": null
+    },
+    {
+      "id": 2,
+      "name": "light snowy white frost and patches of glowing lime green cursed moss on wood",
+      "color": "#e5e7eb",
+      "baseTileId": "161ee12d-7aa4-4de6-b018-e296d58fa04c",
+      "walkable": null
+    },
+    {
+      "id": 1,
+      "name": "thick snowy white winter snow crust with slight icy blue shadows and tiny dark emerald pine needles",
+      "color": "#e5e7eb",
+      "baseTileId": "597963bb-45c6-4d83-98ee-f8ca029a8590",
+      "walkable": null
+    }
+  ],
+  "tilesets": [
+    {
+      "id": "375399ea-e578-4d96-a1b2-58220b6d01c1",
+      "filename": "light snowy white frost and patches of glowing lime green cursed moss on wood-Empty.png",
+      "lowerTerrain": "light snowy white frost and patches of glowing lime green cursed moss on wood",
+      "upperTerrain": "Empty",
+      "lowerTerrainId": 2,
+      "upperTerrainId": 0,
+      "transitionSize": 0,
+      "transitionDescription": null,
+      "tileSize": 32,
+      "gridLayout": "4x4",
+      "wangIndexMapping": "standard",
+      "view": "side",
+      "tilesetType": "sidescroller"
+    },
+    {
+      "id": "9a6562f9-80a9-4185-ba8a-0783d821237c",
+      "filename": "glowing lime green magical moss and icy dark emerald crystal crust-Empty.png",
+      "lowerTerrain": "glowing lime green magical moss and icy dark emerald crystal crust",
+      "upperTerrain": "Empty",
+      "lowerTerrainId": 3,
+      "upperTerrainId": 0,
+      "transitionSize": 0,
+      "transitionDescription": null,
+      "tileSize": 32,
+      "gridLayout": "4x4",
+      "wangIndexMapping": "standard",
+      "view": "side",
+      "tilesetType": "sidescroller"
+    },
+    {
+      "id": "c86e31dc-d6fe-449b-a20f-c817705b335a",
+      "filename": "thick snowy white winter snow crust with slight icy blue shadows and tiny dark emerald pine-2801bba3.png",
+      "lowerTerrain": "thick snowy white winter snow crust with slight icy blue shadows and tiny dark emerald pine needles",
+      "upperTerrain": "Empty",
+      "lowerTerrainId": 1,
+      "upperTerrainId": 0,
+      "transitionSize": 0,
+      "transitionDescription": null,
+      "tileSize": 32,
+      "gridLayout": "4x4",
+      "wangIndexMapping": "standard",
+      "view": "side",
+      "tilesetType": "sidescroller"
+    }
+  ],
+  "overlays": [],
+  "background": {
+    "type": "preset",
+    "name": "Green Hills",
+    "repeatX": true,
+    "repeatY": false,
+    "worldCoordinates": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "dimensions": {
+      "width": 512,
+      "height": 288
+    },
+    "presetId": "1_green_hills",
+    "assetPath": "/sidescroller-map-editor/backgrounds/1_green_hills.png",
+    "verticalExtend": {
+      "enabled": false,
+      "topHeight": 0,
+      "bottomHeight": 0
+    },
+    "filename": "backgrounds/1_green_hills.png"
+  },
+  "mapId": "a3035549-6321-4974-80ed-0daaaab07fad",
+  "gameplayAnnotations": {
+    "version": "1.0.0",
+    "file": "annotations.json"
+  }
+}

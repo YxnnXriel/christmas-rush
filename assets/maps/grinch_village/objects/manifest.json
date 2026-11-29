@@ -1,0 +1,1514 @@
+{
+  "version": "1.0.0",
+  "totalObjects": 58,
+  "objects": [
+    {
+      "id": "2fb471a5-b589-46bd-8314-d97050ff15fb",
+      "name": "Twisted Snowy Pine Tree",
+      "filename": "2fb471a5-b589-46bd-8314-d97050ff15fb.png",
+      "boundingBox": {
+        "x": 16,
+        "y": 464,
+        "width": 64,
+        "height": 112
+      },
+      "groundBounds": {
+        "x": 18.0,
+        "y": 544.0,
+        "width": 60.0,
+        "height": 28.0
+      },
+      "layer": 1,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Twisted Snowy Pine Tree (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.753484+00:00",
+        "generatedAt": "2026-11-28T22:21:28.753484+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "945872c8-6d6d-4baa-9c29-68ed8f765548",
+      "name": "Abandoned Crooked Christmas Sleigh",
+      "filename": "945872c8-6d6d-4baa-9c29-68ed8f765548.png",
+      "boundingBox": {
+        "x": 72,
+        "y": 528,
+        "width": 80,
+        "height": 48
+      },
+      "groundBounds": {
+        "x": 85.0,
+        "y": 561.0,
+        "width": 58.0,
+        "height": 12.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Abandoned Crooked Christmas Sleigh (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.753564+00:00",
+        "generatedAt": "2026-11-28T22:21:28.753564+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "5d7428bf-28a7-4129-a5e0-98490ebed43d",
+      "name": "Glowing Green Magical Lantern",
+      "filename": "5d7428bf-28a7-4129-a5e0-98490ebed43d.png",
+      "boundingBox": {
+        "x": 160,
+        "y": 512,
+        "width": 32,
+        "height": 64
+      },
+      "groundBounds": {
+        "x": 171.0,
+        "y": 558.0,
+        "width": 18.0,
+        "height": 16.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Glowing Green Magical Lantern (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.753607+00:00",
+        "generatedAt": "2026-11-28T22:21:28.753607+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "e773661b-f73c-42d0-a2cb-368a00ca21cb",
+      "name": "Crooked Candy Cane & Broken Ornaments",
+      "filename": "e773661b-f73c-42d0-a2cb-368a00ca21cb.png",
+      "boundingBox": {
+        "x": 184,
+        "y": 520,
+        "width": 48,
+        "height": 56
+      },
+      "groundBounds": {
+        "x": 191.0,
+        "y": 560.0,
+        "width": 38.0,
+        "height": 14.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Crooked Candy Cane & Broken Ornaments (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.753641+00:00",
+        "generatedAt": "2026-11-28T22:21:28.753641+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "d77bd943-ac44-478a-9f86-0c3415330385",
+      "name": "Stolen Presents and Empty Boxes",
+      "filename": "d77bd943-ac44-478a-9f86-0c3415330385.png",
+      "boundingBox": {
+        "x": 272,
+        "y": 472,
+        "width": 64,
+        "height": 40
+      },
+      "groundBounds": {
+        "x": 274.0,
+        "y": 496.0,
+        "width": 61.0,
+        "height": 10.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Stolen Presents and Empty Boxes (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.753675+00:00",
+        "generatedAt": "2026-11-28T22:21:28.753675+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "3d60ebf8-501e-4b18-af00-1e6f91cea4c1",
+      "name": "Wooden Climbing Ladder",
+      "filename": "3d60ebf8-501e-4b18-af00-1e6f91cea4c1.png",
+      "boundingBox": {
+        "x": 352,
+        "y": 480,
+        "width": 32,
+        "height": 96
+      },
+      "groundBounds": {
+        "x": 356.0,
+        "y": 552.0,
+        "width": 26.0,
+        "height": 24.0
+      },
+      "layer": 1,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Wooden Climbing Ladder (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.753708+00:00",
+        "generatedAt": "2026-11-28T22:21:28.753708+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "e7c3e41e-f85c-4828-879c-c96ae1f8c3a2",
+      "name": "Wooden Climbing Ladder",
+      "filename": "e7c3e41e-f85c-4828-879c-c96ae1f8c3a2.png",
+      "boundingBox": {
+        "x": 352,
+        "y": 384,
+        "width": 32,
+        "height": 96
+      },
+      "groundBounds": {
+        "x": 356.0,
+        "y": 456.0,
+        "width": 26.0,
+        "height": 24.0
+      },
+      "layer": 1,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Wooden Climbing Ladder (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.753741+00:00",
+        "generatedAt": "2026-11-28T22:21:28.753741+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "a9a73f8e-d2c6-44ca-8c56-3e941396e397",
+      "name": "Crooked Christmas House (Red)",
+      "filename": "a9a73f8e-d2c6-44ca-8c56-3e941396e397.png",
+      "boundingBox": {
+        "x": 416,
+        "y": 480,
+        "width": 96,
+        "height": 96
+      },
+      "groundBounds": {
+        "x": 423.0,
+        "y": 548.0,
+        "width": 81.0,
+        "height": 24.0
+      },
+      "layer": 1,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Crooked Christmas House (Red) (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.753772+00:00",
+        "generatedAt": "2026-11-28T22:21:28.753772+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "97f5608d-2803-447f-8c7d-ae4ae86d721d",
+      "name": "Glowing Green Magical Lantern",
+      "filename": "97f5608d-2803-447f-8c7d-ae4ae86d721d.png",
+      "boundingBox": {
+        "x": 512,
+        "y": 512,
+        "width": 32,
+        "height": 64
+      },
+      "groundBounds": {
+        "x": 523.0,
+        "y": 558.0,
+        "width": 18.0,
+        "height": 16.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Glowing Green Magical Lantern (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.753803+00:00",
+        "generatedAt": "2026-11-28T22:21:28.753803+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "59d2f9f3-4375-448a-9471-f2575a3ae56a",
+      "name": "Stolen Presents and Empty Boxes",
+      "filename": "59d2f9f3-4375-448a-9471-f2575a3ae56a.png",
+      "boundingBox": {
+        "x": 368,
+        "y": 376,
+        "width": 64,
+        "height": 40
+      },
+      "groundBounds": {
+        "x": 370.0,
+        "y": 400.0,
+        "width": 61.0,
+        "height": 10.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Stolen Presents and Empty Boxes (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.753834+00:00",
+        "generatedAt": "2026-11-28T22:21:28.753834+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "01d451f7-8bd5-4d0c-b213-d3710a8a57ae",
+      "name": "Glowing Green Magical Lantern",
+      "filename": "01d451f7-8bd5-4d0c-b213-d3710a8a57ae.png",
+      "boundingBox": {
+        "x": 480,
+        "y": 352,
+        "width": 32,
+        "height": 64
+      },
+      "groundBounds": {
+        "x": 491.0,
+        "y": 398.0,
+        "width": 18.0,
+        "height": 16.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Glowing Green Magical Lantern (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.753864+00:00",
+        "generatedAt": "2026-11-28T22:21:28.753864+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "ee662242-54cb-4c30-a6f0-e834dc94abfc",
+      "name": "Collectible Magical Power Crystal",
+      "filename": "ee662242-54cb-4c30-a6f0-e834dc94abfc.png",
+      "boundingBox": {
+        "x": 606,
+        "y": 304,
+        "width": 36,
+        "height": 48
+      },
+      "groundBounds": {
+        "x": 607.0,
+        "y": 337.0,
+        "width": 34.0,
+        "height": 12.0
+      },
+      "layer": 3,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Collectible Magical Power Crystal (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.753894+00:00",
+        "generatedAt": "2026-11-28T22:21:28.753894+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "56d4d3e9-7472-4d3d-80cc-e81a03c9aea3",
+      "name": "Crooked Christmas House (Cursed Emerald)",
+      "filename": "56d4d3e9-7472-4d3d-80cc-e81a03c9aea3.png",
+      "boundingBox": {
+        "x": 768,
+        "y": 256,
+        "width": 96,
+        "height": 96
+      },
+      "groundBounds": {
+        "x": 771.0,
+        "y": 325.0,
+        "width": 90.0,
+        "height": 24.0
+      },
+      "layer": 1,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Crooked Christmas House (Cursed Emerald) (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.753926+00:00",
+        "generatedAt": "2026-11-28T22:21:28.753926+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "cdc2d9cb-be2d-41d7-a5fe-70c9eab236f8",
+      "name": "Crooked Candy Cane & Broken Ornaments",
+      "filename": "cdc2d9cb-be2d-41d7-a5fe-70c9eab236f8.png",
+      "boundingBox": {
+        "x": 856,
+        "y": 296,
+        "width": 48,
+        "height": 56
+      },
+      "groundBounds": {
+        "x": 863.0,
+        "y": 336.0,
+        "width": 38.0,
+        "height": 14.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Crooked Candy Cane & Broken Ornaments (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.753965+00:00",
+        "generatedAt": "2026-11-28T22:21:28.753965+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "2e82a88c-8bf6-4ee6-8338-966886daf4cf",
+      "name": "Suspended Rope Bridge",
+      "filename": "2e82a88c-8bf6-4ee6-8338-966886daf4cf.png",
+      "boundingBox": {
+        "x": 576,
+        "y": 556,
+        "width": 96,
+        "height": 40
+      },
+      "groundBounds": {
+        "x": 588.0,
+        "y": 577.0,
+        "width": 72.0,
+        "height": 10.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Suspended Rope Bridge (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.753992+00:00",
+        "generatedAt": "2026-11-28T22:21:28.753992+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "15caa210-7d3c-42a0-9374-e4633136f77e",
+      "name": "Thorny Cursed Bramble Vines",
+      "filename": "15caa210-7d3c-42a0-9374-e4633136f77e.png",
+      "boundingBox": {
+        "x": 560,
+        "y": 632,
+        "width": 64,
+        "height": 40
+      },
+      "groundBounds": {
+        "x": 561.0,
+        "y": 650.0,
+        "width": 61.0,
+        "height": 10.0
+      },
+      "layer": 3,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Thorny Cursed Bramble Vines (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754018+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754018+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "58c4b959-19b3-4e33-b962-3ea8a88e06c0",
+      "name": "Twisted Snowy Pine Tree",
+      "filename": "58c4b959-19b3-4e33-b962-3ea8a88e06c0.png",
+      "boundingBox": {
+        "x": 688,
+        "y": 464,
+        "width": 64,
+        "height": 112
+      },
+      "groundBounds": {
+        "x": 690.0,
+        "y": 544.0,
+        "width": 60.0,
+        "height": 28.0
+      },
+      "layer": 1,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Twisted Snowy Pine Tree (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754044+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754044+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "39a9fcac-5b2f-4426-9c12-799e517b9b56",
+      "name": "Thorny Cursed Bramble Vines",
+      "filename": "39a9fcac-5b2f-4426-9c12-799e517b9b56.png",
+      "boundingBox": {
+        "x": 752,
+        "y": 536,
+        "width": 64,
+        "height": 40
+      },
+      "groundBounds": {
+        "x": 753.0,
+        "y": 554.0,
+        "width": 61.0,
+        "height": 10.0
+      },
+      "layer": 3,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Thorny Cursed Bramble Vines (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754072+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754072+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "f4f91639-b6e6-4dd3-8bcf-1a6453a9286a",
+      "name": "Fake Cursed Present Trap",
+      "filename": "f4f91639-b6e6-4dd3-8bcf-1a6453a9286a.png",
+      "boundingBox": {
+        "x": 830,
+        "y": 540,
+        "width": 36,
+        "height": 36
+      },
+      "groundBounds": {
+        "x": 835.0,
+        "y": 564.0,
+        "width": 26.0,
+        "height": 9.0
+      },
+      "layer": 3,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Fake Cursed Present Trap (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754100+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754100+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "323de5bc-40d2-46ca-acc4-1e850bcbe9fa",
+      "name": "Glowing Green Magical Lantern",
+      "filename": "323de5bc-40d2-46ca-acc4-1e850bcbe9fa.png",
+      "boundingBox": {
+        "x": 896,
+        "y": 512,
+        "width": 32,
+        "height": 64
+      },
+      "groundBounds": {
+        "x": 907.0,
+        "y": 558.0,
+        "width": 18.0,
+        "height": 16.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Glowing Green Magical Lantern (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754126+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754126+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "8568d7aa-2510-4e6e-acd4-15f385dd30e6",
+      "name": "Glowing Green Magical Lantern",
+      "filename": "8568d7aa-2510-4e6e-acd4-15f385dd30e6.png",
+      "boundingBox": {
+        "x": 1056,
+        "y": 640,
+        "width": 32,
+        "height": 64
+      },
+      "groundBounds": {
+        "x": 1067.0,
+        "y": 686.0,
+        "width": 18.0,
+        "height": 16.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Glowing Green Magical Lantern (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754153+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754153+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "d2b9dd44-991a-4319-a9d6-af5095d9f044",
+      "name": "Stolen Presents and Empty Boxes",
+      "filename": "d2b9dd44-991a-4319-a9d6-af5095d9f044.png",
+      "boundingBox": {
+        "x": 1136,
+        "y": 664,
+        "width": 64,
+        "height": 40
+      },
+      "groundBounds": {
+        "x": 1138.0,
+        "y": 688.0,
+        "width": 61.0,
+        "height": 10.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Stolen Presents and Empty Boxes (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754180+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754180+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "d80b14cc-859d-4f2e-8ac3-dca53893d715",
+      "name": "Thorny Cursed Bramble Vines",
+      "filename": "d80b14cc-859d-4f2e-8ac3-dca53893d715.png",
+      "boundingBox": {
+        "x": 1232,
+        "y": 664,
+        "width": 64,
+        "height": 40
+      },
+      "groundBounds": {
+        "x": 1233.0,
+        "y": 682.0,
+        "width": 61.0,
+        "height": 10.0
+      },
+      "layer": 3,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Thorny Cursed Bramble Vines (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754207+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754207+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "d3a20c1a-d8ab-43be-996b-64ea63d18df9",
+      "name": "Collectible Magical Power Crystal",
+      "filename": "d3a20c1a-d8ab-43be-996b-64ea63d18df9.png",
+      "boundingBox": {
+        "x": 1342,
+        "y": 656,
+        "width": 36,
+        "height": 48
+      },
+      "groundBounds": {
+        "x": 1343.0,
+        "y": 689.0,
+        "width": 34.0,
+        "height": 12.0
+      },
+      "layer": 3,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Collectible Magical Power Crystal (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754235+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754235+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "86f3e834-4e25-4a21-813c-d6682a22a57e",
+      "name": "Glowing Green Magical Lantern",
+      "filename": "86f3e834-4e25-4a21-813c-d6682a22a57e.png",
+      "boundingBox": {
+        "x": 1408,
+        "y": 640,
+        "width": 32,
+        "height": 64
+      },
+      "groundBounds": {
+        "x": 1419.0,
+        "y": 686.0,
+        "width": 18.0,
+        "height": 16.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Glowing Green Magical Lantern (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754261+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754261+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "8362823f-5717-4bd2-9848-4ef008d7a786",
+      "name": "Wooden Climbing Ladder",
+      "filename": "8362823f-5717-4bd2-9848-4ef008d7a786.png",
+      "boundingBox": {
+        "x": 1472,
+        "y": 608,
+        "width": 32,
+        "height": 96
+      },
+      "groundBounds": {
+        "x": 1476.0,
+        "y": 680.0,
+        "width": 26.0,
+        "height": 24.0
+      },
+      "layer": 1,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Wooden Climbing Ladder (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754288+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754288+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "b922119e-e503-4d94-b519-c1defb8d1db5",
+      "name": "Wooden Climbing Ladder",
+      "filename": "b922119e-e503-4d94-b519-c1defb8d1db5.png",
+      "boundingBox": {
+        "x": 1472,
+        "y": 512,
+        "width": 32,
+        "height": 96
+      },
+      "groundBounds": {
+        "x": 1476.0,
+        "y": 584.0,
+        "width": 26.0,
+        "height": 24.0
+      },
+      "layer": 1,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Wooden Climbing Ladder (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754315+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754315+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "43b94afa-b9a0-45c8-943a-7eb5825979d3",
+      "name": "Wooden Climbing Ladder",
+      "filename": "43b94afa-b9a0-45c8-943a-7eb5825979d3.png",
+      "boundingBox": {
+        "x": 1024,
+        "y": 384,
+        "width": 32,
+        "height": 96
+      },
+      "groundBounds": {
+        "x": 1028.0,
+        "y": 456.0,
+        "width": 26.0,
+        "height": 24.0
+      },
+      "layer": 1,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Wooden Climbing Ladder (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754342+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754342+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "bae4671a-463c-4712-8e1b-9198c12ba0e8",
+      "name": "Wooden Climbing Ladder",
+      "filename": "bae4671a-463c-4712-8e1b-9198c12ba0e8.png",
+      "boundingBox": {
+        "x": 1024,
+        "y": 288,
+        "width": 32,
+        "height": 96
+      },
+      "groundBounds": {
+        "x": 1028.0,
+        "y": 360.0,
+        "width": 26.0,
+        "height": 24.0
+      },
+      "layer": 1,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Wooden Climbing Ladder (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754368+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754368+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "f8c5b6f1-f98b-4471-9985-ec794f8ec809",
+      "name": "Crooked Christmas House (Red)",
+      "filename": "f8c5b6f1-f98b-4471-9985-ec794f8ec809.png",
+      "boundingBox": {
+        "x": 1088,
+        "y": 384,
+        "width": 96,
+        "height": 96
+      },
+      "groundBounds": {
+        "x": 1095.0,
+        "y": 452.0,
+        "width": 81.0,
+        "height": 24.0
+      },
+      "layer": 1,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Crooked Christmas House (Red) (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754394+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754394+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "67a86917-2059-4e3b-bae1-48337e36bf9c",
+      "name": "Abandoned Crooked Christmas Sleigh",
+      "filename": "67a86917-2059-4e3b-bae1-48337e36bf9c.png",
+      "boundingBox": {
+        "x": 1192,
+        "y": 432,
+        "width": 80,
+        "height": 48
+      },
+      "groundBounds": {
+        "x": 1205.0,
+        "y": 465.0,
+        "width": 58.0,
+        "height": 12.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Abandoned Crooked Christmas Sleigh (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754422+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754422+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "41c63954-8643-456d-a467-0bc6e9664eb4",
+      "name": "Fake Cursed Present Trap",
+      "filename": "41c63954-8643-456d-a467-0bc6e9664eb4.png",
+      "boundingBox": {
+        "x": 1278,
+        "y": 444,
+        "width": 36,
+        "height": 36
+      },
+      "groundBounds": {
+        "x": 1283.0,
+        "y": 468.0,
+        "width": 26.0,
+        "height": 9.0
+      },
+      "layer": 3,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Fake Cursed Present Trap (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754452+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754452+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "9d8710ea-85e5-4b18-85c9-08d1ea055fdd",
+      "name": "Thorny Cursed Bramble Vines",
+      "filename": "9d8710ea-85e5-4b18-85c9-08d1ea055fdd.png",
+      "boundingBox": {
+        "x": 1360,
+        "y": 440,
+        "width": 64,
+        "height": 40
+      },
+      "groundBounds": {
+        "x": 1361.0,
+        "y": 458.0,
+        "width": 61.0,
+        "height": 10.0
+      },
+      "layer": 3,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Thorny Cursed Bramble Vines (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754482+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754482+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "e84e807f-f68a-424a-9961-a135f152ff2e",
+      "name": "Twisted Snowy Pine Tree",
+      "filename": "e84e807f-f68a-424a-9961-a135f152ff2e.png",
+      "boundingBox": {
+        "x": 1424,
+        "y": 368,
+        "width": 64,
+        "height": 112
+      },
+      "groundBounds": {
+        "x": 1426.0,
+        "y": 448.0,
+        "width": 60.0,
+        "height": 28.0
+      },
+      "layer": 1,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Twisted Snowy Pine Tree (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754512+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754512+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "e6b0df52-a784-4c57-b2ca-6450135ea211",
+      "name": "Glowing Green Magical Lantern",
+      "filename": "e6b0df52-a784-4c57-b2ca-6450135ea211.png",
+      "boundingBox": {
+        "x": 1056,
+        "y": 256,
+        "width": 32,
+        "height": 64
+      },
+      "groundBounds": {
+        "x": 1067.0,
+        "y": 302.0,
+        "width": 18.0,
+        "height": 16.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Glowing Green Magical Lantern (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754542+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754542+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "1b9ffd69-b7e7-463b-93ff-ad38b13fab4f",
+      "name": "Suspended Rope Bridge",
+      "filename": "1b9ffd69-b7e7-463b-93ff-ad38b13fab4f.png",
+      "boundingBox": {
+        "x": 1120,
+        "y": 296,
+        "width": 96,
+        "height": 40
+      },
+      "groundBounds": {
+        "x": 1132.0,
+        "y": 317.0,
+        "width": 72.0,
+        "height": 10.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Suspended Rope Bridge (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754572+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754572+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "96f18f98-3e77-4a14-9a07-df2ee62377cd",
+      "name": "Collectible Magical Power Crystal",
+      "filename": "96f18f98-3e77-4a14-9a07-df2ee62377cd.png",
+      "boundingBox": {
+        "x": 1246,
+        "y": 272,
+        "width": 36,
+        "height": 48
+      },
+      "groundBounds": {
+        "x": 1247.0,
+        "y": 305.0,
+        "width": 34.0,
+        "height": 12.0
+      },
+      "layer": 3,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Collectible Magical Power Crystal (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754602+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754602+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "7e35ab00-eb63-4c38-a728-99e37aafad87",
+      "name": "Suspended Rope Bridge",
+      "filename": "7e35ab00-eb63-4c38-a728-99e37aafad87.png",
+      "boundingBox": {
+        "x": 1280,
+        "y": 296,
+        "width": 96,
+        "height": 40
+      },
+      "groundBounds": {
+        "x": 1292.0,
+        "y": 317.0,
+        "width": 72.0,
+        "height": 10.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Suspended Rope Bridge (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754632+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754632+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "28c72ac4-47e6-4074-af5e-29ff379fc7bc",
+      "name": "Stolen Presents and Empty Boxes",
+      "filename": "28c72ac4-47e6-4074-af5e-29ff379fc7bc.png",
+      "boundingBox": {
+        "x": 1424,
+        "y": 280,
+        "width": 64,
+        "height": 40
+      },
+      "groundBounds": {
+        "x": 1426.0,
+        "y": 304.0,
+        "width": 61.0,
+        "height": 10.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Stolen Presents and Empty Boxes (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754663+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754663+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "fe67b768-d775-4545-8344-c4c41507f363",
+      "name": "Thorny Cursed Bramble Vines",
+      "filename": "fe67b768-d775-4545-8344-c4c41507f363.png",
+      "boundingBox": {
+        "x": 1648,
+        "y": 664,
+        "width": 64,
+        "height": 40
+      },
+      "groundBounds": {
+        "x": 1649.0,
+        "y": 682.0,
+        "width": 61.0,
+        "height": 10.0
+      },
+      "layer": 3,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Thorny Cursed Bramble Vines (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754693+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754693+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "7b108771-51dd-455b-94ae-4b2f2abc11bd",
+      "name": "Stolen Presents and Empty Boxes",
+      "filename": "7b108771-51dd-455b-94ae-4b2f2abc11bd.png",
+      "boundingBox": {
+        "x": 1776,
+        "y": 664,
+        "width": 64,
+        "height": 40
+      },
+      "groundBounds": {
+        "x": 1778.0,
+        "y": 688.0,
+        "width": 61.0,
+        "height": 10.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Stolen Presents and Empty Boxes (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754720+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754720+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "6ae9f608-b079-450d-bce8-8c591f31a154",
+      "name": "Wooden Climbing Ladder",
+      "filename": "6ae9f608-b079-450d-bce8-8c591f31a154.png",
+      "boundingBox": {
+        "x": 1888,
+        "y": 608,
+        "width": 32,
+        "height": 96
+      },
+      "groundBounds": {
+        "x": 1892.0,
+        "y": 680.0,
+        "width": 26.0,
+        "height": 24.0
+      },
+      "layer": 1,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Wooden Climbing Ladder (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754747+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754747+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "ceb09a51-9f8f-4fa1-aaf9-ac77343fc63b",
+      "name": "Wooden Climbing Ladder",
+      "filename": "ceb09a51-9f8f-4fa1-aaf9-ac77343fc63b.png",
+      "boundingBox": {
+        "x": 1888,
+        "y": 512,
+        "width": 32,
+        "height": 96
+      },
+      "groundBounds": {
+        "x": 1892.0,
+        "y": 584.0,
+        "width": 26.0,
+        "height": 24.0
+      },
+      "layer": 1,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Wooden Climbing Ladder (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754773+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754773+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "62aa5ea7-76a1-4a5d-adc8-aadf2dc5c896",
+      "name": "Crooked Candy Cane & Broken Ornaments",
+      "filename": "62aa5ea7-76a1-4a5d-adc8-aadf2dc5c896.png",
+      "boundingBox": {
+        "x": 1592,
+        "y": 520,
+        "width": 48,
+        "height": 56
+      },
+      "groundBounds": {
+        "x": 1599.0,
+        "y": 560.0,
+        "width": 38.0,
+        "height": 14.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Crooked Candy Cane & Broken Ornaments (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754798+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754798+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "9eeeddb4-a5a5-4e88-80e6-3d71534744d5",
+      "name": "Suspended Rope Bridge",
+      "filename": "9eeeddb4-a5a5-4e88-80e6-3d71534744d5.png",
+      "boundingBox": {
+        "x": 1664,
+        "y": 554,
+        "width": 96,
+        "height": 40
+      },
+      "groundBounds": {
+        "x": 1676.0,
+        "y": 575.0,
+        "width": 72.0,
+        "height": 10.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Suspended Rope Bridge (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754822+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754822+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "56b18eab-79b1-45ab-8a4f-fcb3ee9692ed",
+      "name": "Glowing Green Magical Lantern",
+      "filename": "56b18eab-79b1-45ab-8a4f-fcb3ee9692ed.png",
+      "boundingBox": {
+        "x": 1792,
+        "y": 480,
+        "width": 32,
+        "height": 64
+      },
+      "groundBounds": {
+        "x": 1803.0,
+        "y": 526.0,
+        "width": 18.0,
+        "height": 16.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Glowing Green Magical Lantern (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754846+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754846+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "d0a04732-cc76-417d-bf6b-24253da926f6",
+      "name": "Wooden Climbing Ladder",
+      "filename": "d0a04732-cc76-417d-bf6b-24253da926f6.png",
+      "boundingBox": {
+        "x": 1824,
+        "y": 448,
+        "width": 32,
+        "height": 96
+      },
+      "groundBounds": {
+        "x": 1828.0,
+        "y": 520.0,
+        "width": 26.0,
+        "height": 24.0
+      },
+      "layer": 1,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Wooden Climbing Ladder (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754871+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754871+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "ada6ac55-ccc6-46ac-b6b1-53ad1f33a4fc",
+      "name": "Wooden Climbing Ladder",
+      "filename": "ada6ac55-ccc6-46ac-b6b1-53ad1f33a4fc.png",
+      "boundingBox": {
+        "x": 1824,
+        "y": 352,
+        "width": 32,
+        "height": 96
+      },
+      "groundBounds": {
+        "x": 1828.0,
+        "y": 424.0,
+        "width": 26.0,
+        "height": 24.0
+      },
+      "layer": 1,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Wooden Climbing Ladder (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754911+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754911+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "a044caff-473a-43f9-bc27-1082c0d510ad",
+      "name": "Crooked Christmas House (Cursed Emerald)",
+      "filename": "a044caff-473a-43f9-bc27-1082c0d510ad.png",
+      "boundingBox": {
+        "x": 1696,
+        "y": 288,
+        "width": 96,
+        "height": 96
+      },
+      "groundBounds": {
+        "x": 1699.0,
+        "y": 357.0,
+        "width": 90.0,
+        "height": 24.0
+      },
+      "layer": 1,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Crooked Christmas House (Cursed Emerald) (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754937+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754937+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "b70a9c87-5a9d-461c-81d7-b424f2dbb17f",
+      "name": "Collectible Magical Power Crystal",
+      "filename": "b70a9c87-5a9d-461c-81d7-b424f2dbb17f.png",
+      "boundingBox": {
+        "x": 1662,
+        "y": 336,
+        "width": 36,
+        "height": 48
+      },
+      "groundBounds": {
+        "x": 1663.0,
+        "y": 369.0,
+        "width": 34.0,
+        "height": 12.0
+      },
+      "layer": 3,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Collectible Magical Power Crystal (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.754965+00:00",
+        "generatedAt": "2026-11-28T22:21:28.754965+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "df750927-15fc-47ed-b7e7-b4a339dece7f",
+      "name": "Twisted Snowy Pine Tree",
+      "filename": "df750927-15fc-47ed-b7e7-b4a339dece7f.png",
+      "boundingBox": {
+        "x": 1904,
+        "y": 432,
+        "width": 64,
+        "height": 112
+      },
+      "groundBounds": {
+        "x": 1906.0,
+        "y": 512.0,
+        "width": 60.0,
+        "height": 28.0
+      },
+      "layer": 1,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Twisted Snowy Pine Tree (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.755003+00:00",
+        "generatedAt": "2026-11-28T22:21:28.755003+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "c6e63f11-f9ac-4dd3-a99c-4688ede41f7d",
+      "name": "Crooked Christmas House (Red)",
+      "filename": "c6e63f11-f9ac-4dd3-a99c-4688ede41f7d.png",
+      "boundingBox": {
+        "x": 1952,
+        "y": 448,
+        "width": 96,
+        "height": 96
+      },
+      "groundBounds": {
+        "x": 1959.0,
+        "y": 516.0,
+        "width": 81.0,
+        "height": 24.0
+      },
+      "layer": 1,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Crooked Christmas House (Red) (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.755031+00:00",
+        "generatedAt": "2026-11-28T22:21:28.755031+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "a38a051a-fc33-4dd1-a7f2-2dcd229a5969",
+      "name": "Stolen Presents and Empty Boxes",
+      "filename": "a38a051a-fc33-4dd1-a7f2-2dcd229a5969.png",
+      "boundingBox": {
+        "x": 1968,
+        "y": 344,
+        "width": 64,
+        "height": 40
+      },
+      "groundBounds": {
+        "x": 1970.0,
+        "y": 368.0,
+        "width": 61.0,
+        "height": 10.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Stolen Presents and Empty Boxes (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.755058+00:00",
+        "generatedAt": "2026-11-28T22:21:28.755058+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "ad47f172-49f9-4dab-9d62-210acff49301",
+      "name": "Crooked Candy Cane & Broken Ornaments",
+      "filename": "ad47f172-49f9-4dab-9d62-210acff49301.png",
+      "boundingBox": {
+        "x": 2072,
+        "y": 456,
+        "width": 48,
+        "height": 56
+      },
+      "groundBounds": {
+        "x": 2079.0,
+        "y": 496.0,
+        "width": 38.0,
+        "height": 14.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Crooked Candy Cane & Broken Ornaments (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.755088+00:00",
+        "generatedAt": "2026-11-28T22:21:28.755088+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "b7a7153b-c001-4a4a-959b-de312626540f",
+      "name": "Glowing Green Magical Lantern",
+      "filename": "b7a7153b-c001-4a4a-959b-de312626540f.png",
+      "boundingBox": {
+        "x": 2112,
+        "y": 448,
+        "width": 32,
+        "height": 64
+      },
+      "groundBounds": {
+        "x": 2123.0,
+        "y": 494.0,
+        "width": 18.0,
+        "height": 16.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Glowing Green Magical Lantern (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.755115+00:00",
+        "generatedAt": "2026-11-28T22:21:28.755115+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "70f5e547-edcc-42cd-b7a1-cd6858045e21",
+      "name": "Glowing Green Magical Exit Portal",
+      "filename": "70f5e547-edcc-42cd-b7a1-cd6858045e21.png",
+      "boundingBox": {
+        "x": 2152,
+        "y": 416,
+        "width": 80,
+        "height": 96
+      },
+      "groundBounds": {
+        "x": 2158.0,
+        "y": 476.0,
+        "width": 70.0,
+        "height": 24.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Glowing Green Magical Exit Portal (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.755142+00:00",
+        "generatedAt": "2026-11-28T22:21:28.755142+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "6dc40629-7d42-4587-bcfb-24d6b2664433",
+      "name": "Glowing Green Magical Lantern",
+      "filename": "6dc40629-7d42-4587-bcfb-24d6b2664433.png",
+      "boundingBox": {
+        "x": 2240,
+        "y": 448,
+        "width": 32,
+        "height": 64
+      },
+      "groundBounds": {
+        "x": 2251.0,
+        "y": 494.0,
+        "width": 18.0,
+        "height": 16.0
+      },
+      "layer": 2,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Glowing Green Magical Lantern (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.755169+00:00",
+        "generatedAt": "2026-11-28T22:21:28.755169+00:00"
+      },
+      "isProgress": false
+    },
+    {
+      "id": "b5a08b08-e0e3-48e5-8050-6d69817384ad",
+      "name": "Twisted Snowy Pine Tree",
+      "filename": "b5a08b08-e0e3-48e5-8050-6d69817384ad.png",
+      "boundingBox": {
+        "x": 2256,
+        "y": 400,
+        "width": 64,
+        "height": 112
+      },
+      "groundBounds": {
+        "x": 2258.0,
+        "y": 480.0,
+        "width": 60.0,
+        "height": 28.0
+      },
+      "layer": 1,
+      "visible": true,
+      "locked": false,
+      "description": "Object: Twisted Snowy Pine Tree (unknown)",
+      "metadata": {
+        "lastEdited": "2026-11-28T22:21:28.755196+00:00",
+        "generatedAt": "2026-11-28T22:21:28.755196+00:00"
+      },
+      "isProgress": false
+    }
+  ]
+}

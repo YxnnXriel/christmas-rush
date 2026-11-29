@@ -1,0 +1,30 @@
+{
+  "name": "Ange",
+  "source": "A_magical_black_skin_color_Christmas_angel (autre compte PixelLab)",
+  "directions": [
+    "east",
+    "west"
+  ],
+  "scale": 0.5,
+  "animations": {
+    "idle": {
+      "rotation": true
+    },
+    "walk": {
+      "src": "Walking",
+      "fps": 9,
+      "loop": true
+    },
+    "fall": {
+      "src": "Falling_side",
+      "fps": 11,
+      "loop": false
+    }
+  },
+  "notes": [
+    "Seule animation de côté : Walking (est, ouest = miroir).",
+    "Breathing_Idle et Running n'existent que vers le sud.",
+    "Manque : Idle, Running, Jumping, Running_Jump, Picking_Up, Throw, Getting_Up."
+  ],
+  "pixellab_account": "pixellab2"
+}

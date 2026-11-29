@@ -1,0 +1,25 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/race.gd" id="1_race"]
+
+[node name="ArenaFrostina" type="Node2D"]
+script = ExtResource("1_race")
+map_folder = "res://assets/maps/frostina_ice_palace"
+arena = true
+title = "Palais de glace de Frostina"
+spawn_cols = Array[int]([10, 20, 31, 41])
+min_zoom = 1.0
+max_zoom = 1.6
+char_size = 1.4
+door_cols = Vector2i(5, 46)
+bg_scale = 3.0
+item_scale = 2.0
+ground_items = 8
+box_every = 5.0
+max_boxes = 3
+slippery = true
+pad_color = Color(0.55, 0.85, 1, 1)
+platform_tint = Color(0.78, 0.82, 0.95, 1)
+bg_tint = Color(0.62, 0.62, 0.8, 1)
+level_number = 2
+next_level = "res://scenes/arena_glitch.tscn"

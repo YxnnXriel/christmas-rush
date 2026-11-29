@@ -1,0 +1,110 @@
+{
+  "name": "Glitch",
+  "source": "A_rebellious_Christmas_elf_named_Glitch (autre compte PixelLab)",
+  "directions": [
+    "east",
+    "west"
+  ],
+  "scale": 0.5,
+  "animations": {
+    "idle": {
+      "src": "Breathing_idle",
+      "fps": 6,
+      "loop": true
+    },
+    "walk": {
+      "src": "Walking",
+      "fps": 9,
+      "loop": true
+    },
+    "run": {
+      "src": "Running",
+      "fps": 11,
+      "loop": true
+    },
+    "jump": {
+      "src": "Jumping",
+      "fps": 12,
+      "loop": false,
+      "anchor": "anim",
+      "skip": [
+        6
+      ],
+      "air": [
+        3,
+        5
+      ]
+    },
+    "land": {
+      "src": "Jumping",
+      "fps": 16,
+      "loop": false,
+      "from": 7,
+      "to": 8
+    },
+    "get_up": {
+      "src": "Getting_Up",
+      "fps": 7,
+      "loop": false
+    },
+    "pick_up": {
+      "src": "Picking_Up",
+      "fps": 12,
+      "loop": false,
+      "grab_frame": 2
+    },
+    "throw": {
+      "src": "Throw_Object",
+      "fps": 14,
+      "loop": false,
+      "release_frame": 3
+    },
+    "fall": {
+      "src": "Falling",
+      "fps": 14,
+      "loop": false
+    },
+    "long_jump": {
+      "src": "Running_jump",
+      "fps": 12,
+      "loop": false,
+      "anchor": "anim",
+      "air": [
+        1,
+        5
+      ],
+      "directions": [
+        "west"
+      ]
+    },
+    "long_land": {
+      "src": "Running_jump",
+      "fps": 16,
+      "loop": false,
+      "from": 6,
+      "to": 7,
+      "directions": [
+        "west"
+      ]
+    },
+    "crouch_walk": {
+      "src": "Crouched_walking",
+      "fps": 10,
+      "loop": true
+    },
+    "climb": {
+      "src": "Climbing",
+      "fps": 10,
+      "loop": true,
+      "directions": [
+        "north"
+      ]
+    }
+  },
+  "notes": [
+    "Jumping : frame 6 cassée (retirée).",
+    "Saut long : version ouest utilisée (la version est avait des effets roses parasites), miroir pour l'est.",
+    "Throw_Object : seulement vers l'est (ouest = miroir)."
+  ],
+  "pixellab_account": "pixellab2"
+}

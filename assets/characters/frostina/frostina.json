@@ -1,0 +1,101 @@
+{
+  "name": "Frostina",
+  "source": "A_sinister_and_diabolical_ice_queen_named_Frostina (autre compte PixelLab)",
+  "directions": [
+    "east",
+    "west"
+  ],
+  "scale": 0.5,
+  "animations": {
+    "idle": {
+      "src": "Breathing_Idle",
+      "fps": 6,
+      "loop": true
+    },
+    "walk": {
+      "src": "Walking",
+      "fps": 9,
+      "loop": true
+    },
+    "run": {
+      "src": "Running",
+      "fps": 9,
+      "loop": true
+    },
+    "jump": {
+      "src": "Jumping",
+      "fps": 12,
+      "loop": false,
+      "anchor": "anim",
+      "air": [
+        3,
+        6
+      ]
+    },
+    "land": {
+      "src": "Jumping",
+      "fps": 16,
+      "loop": false,
+      "from": 7,
+      "to": 8
+    },
+    "long_jump": {
+      "src": "Running_Jump",
+      "fps": 12,
+      "loop": false,
+      "anchor": "anim",
+      "air": [
+        1,
+        5
+      ]
+    },
+    "long_land": {
+      "src": "Running_Jump",
+      "fps": 16,
+      "loop": false,
+      "from": 6,
+      "to": 7
+    },
+    "get_up": {
+      "src": "Getting_Up",
+      "fps": 7,
+      "loop": false
+    },
+    "pick_up": {
+      "src": "Picking_Up",
+      "fps": 12,
+      "loop": false,
+      "grab_frame": 2
+    },
+    "throw": {
+      "src": "Throw_Object",
+      "fps": 14,
+      "loop": false,
+      "release_frame": 3
+    },
+    "fall": {
+      "src": "Falling",
+      "fps": 11,
+      "loop": false
+    },
+    "crouch_walk": {
+      "src": "Crouched_walking",
+      "fps": 9,
+      "loop": true
+    },
+    "climb": {
+      "src": "Climbing_v2",
+      "fps": 10,
+      "loop": true,
+      "directions": [
+        "north"
+      ],
+      "from": 2,
+      "to": 7
+    }
+  },
+  "notes": [
+    "Course : 4 frames. Les essais à 8 frames (modèle, puis sur mesure) changeaient la robe ou le sceptre en cours de boucle : non retenus."
+  ],
+  "pixellab_account": "pixellab2"
+}

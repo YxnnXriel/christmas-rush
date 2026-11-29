@@ -1,0 +1,21 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/race.gd" id="1_race"]
+
+[node name="ArenaNorthPole" type="Node2D"]
+script = ExtResource("1_race")
+map_folder = "res://assets/maps/north_pole_arena"
+arena = true
+title = "Arène du Pôle Nord"
+spawn_cols = Array[int]([12, 22, 33, 43])
+min_zoom = 1.0
+max_zoom = 1.7
+char_size = 1.4
+door_cols = Vector2i(8, 47)
+bg_scale = 3.0
+item_scale = 2.0
+ground_items = 6
+box_every = 6.0
+max_boxes = 2
+level_number = 1
+next_level = "res://scenes/arena_frostina.tscn"

@@ -1,0 +1,1144 @@
+{
+  "arenaName": "The Grinch's Cursed Arena",
+  "objects": [
+    {
+      "boundingBox": {
+        "height": 112,
+        "width": 64,
+        "x": 32,
+        "y": 1016
+      },
+      "filename": "twisted_tree.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 64,
+        "x": 32,
+        "y": 1120
+      },
+      "layer": 0,
+      "name": "Twisted Basin Pine"
+    },
+    {
+      "boundingBox": {
+        "height": 56,
+        "width": 64,
+        "x": 166,
+        "y": 1070
+      },
+      "filename": "snowman_fence.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 64,
+        "x": 166,
+        "y": 1120
+      },
+      "layer": 1,
+      "name": "Snowman Holly Fence"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 32,
+        "x": 448,
+        "y": 1060
+      },
+      "filename": "green_lantern.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 448,
+        "y": 1120
+      },
+      "layer": 2,
+      "name": "Green Magical Lantern"
+    },
+    {
+      "boundingBox": {
+        "height": 56,
+        "width": 48,
+        "x": 494,
+        "y": 1068
+      },
+      "filename": "candy_cane.png",
+      "flip_h": true,
+      "groundBounds": {
+        "height": 8,
+        "width": 48,
+        "x": 494,
+        "y": 1120
+      },
+      "layer": 1,
+      "name": "Crooked Candy Cane"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 32,
+        "x": 704,
+        "y": 1124
+      },
+      "filename": "green_lantern.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 704,
+        "y": 1184
+      },
+      "layer": 2,
+      "name": "Green Magical Lantern"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 32,
+        "x": 1136,
+        "y": 1124
+      },
+      "filename": "green_lantern.png",
+      "flip_h": true,
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 1136,
+        "y": 1184
+      },
+      "layer": 2,
+      "name": "Green Magical Lantern"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 32,
+        "x": 1504,
+        "y": 1124
+      },
+      "filename": "green_lantern.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 1504,
+        "y": 1184
+      },
+      "layer": 2,
+      "name": "Green Magical Lantern"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 32,
+        "x": 1920,
+        "y": 1124
+      },
+      "filename": "green_lantern.png",
+      "flip_h": true,
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 1920,
+        "y": 1184
+      },
+      "layer": 2,
+      "name": "Green Magical Lantern"
+    },
+    {
+      "boundingBox": {
+        "height": 56,
+        "width": 48,
+        "x": 2126,
+        "y": 1068
+      },
+      "filename": "candy_cane.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 48,
+        "x": 2126,
+        "y": 1120
+      },
+      "layer": 1,
+      "name": "Crooked Candy Cane"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 32,
+        "x": 2304,
+        "y": 1060
+      },
+      "filename": "green_lantern.png",
+      "flip_h": true,
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 2304,
+        "y": 1120
+      },
+      "layer": 2,
+      "name": "Green Magical Lantern"
+    },
+    {
+      "boundingBox": {
+        "height": 112,
+        "width": 64,
+        "x": 2544,
+        "y": 1016
+      },
+      "filename": "twisted_tree.png",
+      "flip_h": true,
+      "groundBounds": {
+        "height": 8,
+        "width": 64,
+        "x": 2544,
+        "y": 1120
+      },
+      "layer": 0,
+      "name": "Twisted Ravine Pine"
+    },
+    {
+      "boundingBox": {
+        "height": 96,
+        "width": 96,
+        "x": 86,
+        "y": 711
+      },
+      "filename": "house_red.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 96,
+        "x": 86,
+        "y": 800
+      },
+      "layer": 0,
+      "name": "Crooked Red Christmas Cottage"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 32,
+        "x": 214,
+        "y": 740
+      },
+      "filename": "green_lantern.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 214,
+        "y": 800
+      },
+      "layer": 2,
+      "name": "Green Magical Lantern"
+    },
+    {
+      "boundingBox": {
+        "height": 80,
+        "width": 96,
+        "x": 310,
+        "y": 729
+      },
+      "filename": "christmas_kiosk.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 96,
+        "x": 310,
+        "y": 800
+      },
+      "layer": 0,
+      "name": "Snowy Christmas Market Kiosk"
+    },
+    {
+      "boundingBox": {
+        "height": 56,
+        "width": 48,
+        "x": 434,
+        "y": 748
+      },
+      "filename": "candy_cane.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 48,
+        "x": 434,
+        "y": 800
+      },
+      "layer": 1,
+      "name": "Crooked Candy Cane"
+    },
+    {
+      "boundingBox": {
+        "height": 56,
+        "width": 64,
+        "x": 474,
+        "y": 750
+      },
+      "filename": "snowman_fence.png",
+      "flip_h": true,
+      "groundBounds": {
+        "height": 8,
+        "width": 64,
+        "x": 474,
+        "y": 800
+      },
+      "layer": 1,
+      "name": "Snowman Fence"
+    },
+    {
+      "boundingBox": {
+        "height": 96,
+        "width": 96,
+        "x": 640,
+        "y": 710
+      },
+      "filename": "house_cursed.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 96,
+        "x": 640,
+        "y": 800
+      },
+      "layer": 0,
+      "name": "Cursed Grinch Cottage West"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 96,
+        "x": 992,
+        "y": 804
+      },
+      "filename": "christmas_garland_arch.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 96,
+        "x": 992,
+        "y": 864
+      },
+      "layer": 1,
+      "name": "West Garland Gateway"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 32,
+        "x": 1130,
+        "y": 804
+      },
+      "filename": "green_lantern.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 1130,
+        "y": 864
+      },
+      "layer": 2,
+      "name": "Green Magical Lantern"
+    },
+    {
+      "boundingBox": {
+        "height": 128,
+        "width": 96,
+        "x": 1290,
+        "y": 749
+      },
+      "filename": "christmas_tree_lit.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 96,
+        "x": 1290,
+        "y": 864
+      },
+      "layer": 0,
+      "name": "Grand Glowing Christmas Tree"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 32,
+        "x": 1514,
+        "y": 804
+      },
+      "filename": "green_lantern.png",
+      "flip_h": true,
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 1514,
+        "y": 864
+      },
+      "layer": 2,
+      "name": "Green Magical Lantern"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 96,
+        "x": 1584,
+        "y": 804
+      },
+      "filename": "christmas_garland_arch.png",
+      "flip_h": true,
+      "groundBounds": {
+        "height": 8,
+        "width": 96,
+        "x": 1584,
+        "y": 864
+      },
+      "layer": 1,
+      "name": "East Garland Gateway"
+    },
+    {
+      "boundingBox": {
+        "height": 48,
+        "width": 80,
+        "x": 1938,
+        "y": 757
+      },
+      "filename": "abandoned_sleigh.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 80,
+        "x": 1938,
+        "y": 800
+      },
+      "layer": 1,
+      "name": "Abandoned Crooked Sleigh"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 32,
+        "x": 2166,
+        "y": 740
+      },
+      "filename": "green_lantern.png",
+      "flip_h": true,
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 2166,
+        "y": 800
+      },
+      "layer": 2,
+      "name": "Green Magical Lantern"
+    },
+    {
+      "boundingBox": {
+        "height": 56,
+        "width": 48,
+        "x": 2216,
+        "y": 748
+      },
+      "filename": "candy_cane.png",
+      "flip_h": true,
+      "groundBounds": {
+        "height": 8,
+        "width": 48,
+        "x": 2216,
+        "y": 800
+      },
+      "layer": 1,
+      "name": "Crooked Candy Cane"
+    },
+    {
+      "boundingBox": {
+        "height": 96,
+        "width": 96,
+        "x": 2304,
+        "y": 710
+      },
+      "filename": "house_cursed.png",
+      "flip_h": true,
+      "groundBounds": {
+        "height": 8,
+        "width": 96,
+        "x": 2304,
+        "y": 800
+      },
+      "layer": 0,
+      "name": "Cursed Grinch Cabin East"
+    },
+    {
+      "boundingBox": {
+        "height": 112,
+        "width": 64,
+        "x": 2438,
+        "y": 696
+      },
+      "filename": "twisted_tree.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 64,
+        "x": 2438,
+        "y": 800
+      },
+      "layer": 0,
+      "name": "Twisted Village Pine"
+    },
+    {
+      "boundingBox": {
+        "height": 96,
+        "width": 96,
+        "x": 2528,
+        "y": 711
+      },
+      "filename": "house_red.png",
+      "flip_h": true,
+      "groundBounds": {
+        "height": 8,
+        "width": 96,
+        "x": 2528,
+        "y": 800
+      },
+      "layer": 0,
+      "name": "Cliffside Red Cottage"
+    },
+    {
+      "boundingBox": {
+        "height": 112,
+        "width": 64,
+        "x": 26,
+        "y": 504
+      },
+      "filename": "twisted_tree.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 64,
+        "x": 26,
+        "y": 608
+      },
+      "layer": 0,
+      "name": "West Overlook Pine"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 32,
+        "x": 131,
+        "y": 548
+      },
+      "filename": "green_lantern.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 131,
+        "y": 608
+      },
+      "layer": 2,
+      "name": "Green Magical Lantern"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 32,
+        "x": 608,
+        "y": 548
+      },
+      "filename": "green_lantern.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 608,
+        "y": 608
+      },
+      "layer": 2,
+      "name": "Green Magical Lantern"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 32,
+        "x": 1142,
+        "y": 644
+      },
+      "filename": "green_lantern.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 1142,
+        "y": 704
+      },
+      "layer": 2,
+      "name": "Green Magical Lantern"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 32,
+        "x": 1494,
+        "y": 644
+      },
+      "filename": "green_lantern.png",
+      "flip_h": true,
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 1494,
+        "y": 704
+      },
+      "layer": 2,
+      "name": "Green Magical Lantern"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 32,
+        "x": 2048,
+        "y": 548
+      },
+      "filename": "green_lantern.png",
+      "flip_h": true,
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 2048,
+        "y": 608
+      },
+      "layer": 2,
+      "name": "Green Magical Lantern"
+    },
+    {
+      "boundingBox": {
+        "height": 112,
+        "width": 64,
+        "x": 2560,
+        "y": 440
+      },
+      "filename": "twisted_tree.png",
+      "flip_h": true,
+      "groundBounds": {
+        "height": 8,
+        "width": 64,
+        "x": 2560,
+        "y": 544
+      },
+      "layer": 0,
+      "name": "East Terrace Pine"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 32,
+        "x": 2464,
+        "y": 484
+      },
+      "filename": "green_lantern.png",
+      "flip_h": true,
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 2464,
+        "y": 544
+      },
+      "layer": 2,
+      "name": "Green Magical Lantern"
+    },
+    {
+      "boundingBox": {
+        "height": 144,
+        "width": 96,
+        "x": 448,
+        "y": 313
+      },
+      "filename": "watchtower.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 96,
+        "x": 448,
+        "y": 448
+      },
+      "layer": 0,
+      "name": "Grinch Belfry Watchtower"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 32,
+        "x": 643,
+        "y": 388
+      },
+      "filename": "green_lantern.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 643,
+        "y": 448
+      },
+      "layer": 2,
+      "name": "Green Magical Lantern"
+    },
+    {
+      "boundingBox": {
+        "height": 56,
+        "width": 48,
+        "x": 354,
+        "y": 396
+      },
+      "filename": "candy_cane.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 48,
+        "x": 354,
+        "y": 448
+      },
+      "layer": 1,
+      "name": "Belfry Candy Cane"
+    },
+    {
+      "boundingBox": {
+        "height": 128,
+        "width": 128,
+        "x": 1264,
+        "y": 326
+      },
+      "filename": "treehouse_canopy.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 128,
+        "x": 1264,
+        "y": 448
+      },
+      "layer": 0,
+      "name": "Mount Crumpit Canopy Treehouse"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 32,
+        "x": 1142,
+        "y": 388
+      },
+      "filename": "green_lantern.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 1142,
+        "y": 448
+      },
+      "layer": 2,
+      "name": "Green Magical Lantern"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 32,
+        "x": 1488,
+        "y": 388
+      },
+      "filename": "green_lantern.png",
+      "flip_h": true,
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 1488,
+        "y": 448
+      },
+      "layer": 2,
+      "name": "Green Magical Lantern"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 32,
+        "x": 1200,
+        "y": 196
+      },
+      "filename": "green_lantern.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 1200,
+        "y": 256
+      },
+      "layer": 2,
+      "name": "Green Magical Lantern"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 32,
+        "x": 1430,
+        "y": 196
+      },
+      "filename": "green_lantern.png",
+      "flip_h": true,
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 1430,
+        "y": 256
+      },
+      "layer": 2,
+      "name": "Green Magical Lantern"
+    },
+    {
+      "boundingBox": {
+        "height": 96,
+        "width": 96,
+        "x": 2048,
+        "y": 358
+      },
+      "filename": "house_cursed.png",
+      "flip_h": true,
+      "groundBounds": {
+        "height": 8,
+        "width": 96,
+        "x": 2048,
+        "y": 448
+      },
+      "layer": 0,
+      "name": "Frost-Spire Observatory Cabin"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 96,
+        "x": 1930,
+        "y": 388
+      },
+      "filename": "christmas_garland_arch.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 96,
+        "x": 1930,
+        "y": 448
+      },
+      "layer": 1,
+      "name": "Observatory Garland Arch"
+    },
+    {
+      "boundingBox": {
+        "height": 112,
+        "width": 64,
+        "x": 2214,
+        "y": 344
+      },
+      "filename": "twisted_tree.png",
+      "flip_h": true,
+      "groundBounds": {
+        "height": 8,
+        "width": 64,
+        "x": 2214,
+        "y": 448
+      },
+      "layer": 0,
+      "name": "Observatory Twisted Pine"
+    },
+    {
+      "boundingBox": {
+        "height": 64,
+        "width": 32,
+        "x": 2006,
+        "y": 292
+      },
+      "filename": "green_lantern.png",
+      "flip_h": false,
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 2006,
+        "y": 352
+      },
+      "layer": 2,
+      "name": "Green Magical Lantern"
+    },
+    {
+      "boundingBox": {
+        "height": 48,
+        "width": 384,
+        "x": 736,
+        "y": 424
+      },
+      "filename": "suspension_bridge_0.png",
+      "groundBounds": {
+        "height": 8,
+        "width": 384,
+        "x": 736,
+        "y": 448
+      },
+      "layer": 2,
+      "name": "Suspension Rope Bridge 1"
+    },
+    {
+      "boundingBox": {
+        "height": 48,
+        "width": 352,
+        "x": 1568,
+        "y": 424
+      },
+      "filename": "suspension_bridge_1.png",
+      "groundBounds": {
+        "height": 8,
+        "width": 352,
+        "x": 1568,
+        "y": 448
+      },
+      "layer": 2,
+      "name": "Suspension Rope Bridge 2"
+    },
+    {
+      "boundingBox": {
+        "height": 384,
+        "width": 32,
+        "x": 768,
+        "y": 800
+      },
+      "filename": "ladder_0.png",
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 768,
+        "y": 1180
+      },
+      "layer": 2,
+      "name": "Wooden Ladder 1"
+    },
+    {
+      "boundingBox": {
+        "height": 384,
+        "width": 32,
+        "x": 1888,
+        "y": 800
+      },
+      "filename": "ladder_1.png",
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 1888,
+        "y": 1180
+      },
+      "layer": 2,
+      "name": "Wooden Ladder 2"
+    },
+    {
+      "boundingBox": {
+        "height": 320,
+        "width": 32,
+        "x": 576,
+        "y": 800
+      },
+      "filename": "ladder_2.png",
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 576,
+        "y": 1116
+      },
+      "layer": 2,
+      "name": "Wooden Ladder 3"
+    },
+    {
+      "boundingBox": {
+        "height": 320,
+        "width": 32,
+        "x": 2080,
+        "y": 800
+      },
+      "filename": "ladder_3.png",
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 2080,
+        "y": 1116
+      },
+      "layer": 2,
+      "name": "Wooden Ladder 4"
+    },
+    {
+      "boundingBox": {
+        "height": 192,
+        "width": 32,
+        "x": 704,
+        "y": 608
+      },
+      "filename": "ladder_4.png",
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 704,
+        "y": 796
+      },
+      "layer": 2,
+      "name": "Wooden Ladder 5"
+    },
+    {
+      "boundingBox": {
+        "height": 160,
+        "width": 32,
+        "x": 1312,
+        "y": 704
+      },
+      "filename": "ladder_5.png",
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 1312,
+        "y": 860
+      },
+      "layer": 2,
+      "name": "Wooden Ladder 6"
+    },
+    {
+      "boundingBox": {
+        "height": 128,
+        "width": 32,
+        "x": 1440,
+        "y": 576
+      },
+      "filename": "ladder_6.png",
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 1440,
+        "y": 700
+      },
+      "layer": 2,
+      "name": "Wooden Ladder 7"
+    },
+    {
+      "boundingBox": {
+        "height": 192,
+        "width": 32,
+        "x": 1952,
+        "y": 608
+      },
+      "filename": "ladder_7.png",
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 1952,
+        "y": 796
+      },
+      "layer": 2,
+      "name": "Wooden Ladder 8"
+    },
+    {
+      "boundingBox": {
+        "height": 160,
+        "width": 32,
+        "x": 544,
+        "y": 448
+      },
+      "filename": "ladder_8.png",
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 544,
+        "y": 604
+      },
+      "layer": 2,
+      "name": "Wooden Ladder 9"
+    },
+    {
+      "boundingBox": {
+        "height": 128,
+        "width": 32,
+        "x": 1248,
+        "y": 448
+      },
+      "filename": "ladder_9.png",
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 1248,
+        "y": 572
+      },
+      "layer": 2,
+      "name": "Wooden Ladder 10"
+    },
+    {
+      "boundingBox": {
+        "height": 160,
+        "width": 32,
+        "x": 2080,
+        "y": 448
+      },
+      "filename": "ladder_10.png",
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 2080,
+        "y": 604
+      },
+      "layer": 2,
+      "name": "Wooden Ladder 11"
+    },
+    {
+      "boundingBox": {
+        "height": 128,
+        "width": 32,
+        "x": 416,
+        "y": 320
+      },
+      "filename": "ladder_11.png",
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 416,
+        "y": 444
+      },
+      "layer": 2,
+      "name": "Wooden Ladder 12"
+    },
+    {
+      "boundingBox": {
+        "height": 192,
+        "width": 32,
+        "x": 1312,
+        "y": 256
+      },
+      "filename": "ladder_12.png",
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 1312,
+        "y": 444
+      },
+      "layer": 2,
+      "name": "Wooden Ladder 13"
+    },
+    {
+      "boundingBox": {
+        "height": 96,
+        "width": 32,
+        "x": 2176,
+        "y": 352
+      },
+      "filename": "ladder_13.png",
+      "groundBounds": {
+        "height": 8,
+        "width": 32,
+        "x": 2176,
+        "y": 444
+      },
+      "layer": 2,
+      "name": "Wooden Ladder 14"
+    }
+  ],
+  "pureEnvironmentOnly": true,
+  "totalObjects": 64,
+  "version": "2.0.0"
+}

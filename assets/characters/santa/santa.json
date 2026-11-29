@@ -1,0 +1,98 @@
+{
+  "name": "Santa claus",
+  "pixellab_id": "325ed105-1bd3-4ae4-a5c5-2a69a3a2606f",
+  "directions": [
+    "east",
+    "west"
+  ],
+  "animations": {
+    "idle": {
+      "src": "Idle",
+      "fps": 8,
+      "loop": true
+    },
+    "walk": {
+      "src": "Walking",
+      "fps": 10,
+      "loop": true
+    },
+    "run": {
+      "src": "running",
+      "fps": 13,
+      "loop": true
+    },
+    "jump": {
+      "src": "Jumping",
+      "fps": 12,
+      "loop": false,
+      "anchor": "anim",
+      "air": [
+        3,
+        6
+      ]
+    },
+    "land": {
+      "src": "Jumping",
+      "fps": 16,
+      "loop": false,
+      "from": 7,
+      "to": 8
+    },
+    "long_jump": {
+      "src": "Running_Jump",
+      "fps": 12,
+      "loop": false,
+      "anchor": "anim",
+      "air": [
+        1,
+        5
+      ]
+    },
+    "long_land": {
+      "src": "Running_Jump",
+      "fps": 16,
+      "loop": false,
+      "from": 6,
+      "to": 7
+    },
+    "crouch_walk": {
+      "src": "Walking_forward",
+      "fps": 10,
+      "loop": true,
+      "from": 3,
+      "to": 12
+    },
+    "get_up": {
+      "src": "Getting_Up",
+      "fps": 7,
+      "loop": false
+    },
+    "pick_up": {
+      "src": "Picking_Up",
+      "fps": 12,
+      "loop": false,
+      "grab_frame": 2
+    },
+    "throw": {
+      "src": "Pull_the_right_arm_backward_bend_the_elbow_slightl",
+      "fps": 22,
+      "loop": false,
+      "release_frame": 7
+    },
+    "fall": {
+      "src": "Falling",
+      "fps": 14,
+      "loop": false
+    },
+    "climb": {
+      "src": "Climbing",
+      "fps": 10,
+      "loop": true,
+      "directions": [
+        "north"
+      ]
+    }
+  },
+  "scale": 1.0,
+  "notes": []
+}

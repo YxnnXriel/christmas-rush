@@ -1,0 +1,145 @@
+{
+  "level_name": "The Grinch's Cursed Village",
+  "game": "Santa vs Grinch: The Race Against Christmas",
+  "map_id": "a3035549-6321-4974-80ed-0daaaab07fad",
+  "grid_size_tiles": [
+    72,
+    24
+  ],
+  "tile_size_px": 32,
+  "world_size_px": [
+    2304,
+    768
+  ],
+  "aspect_ratio": "3:1",
+  "terrains": {
+    "snow": "thick snowy white winter snow crust with slight icy blue shadows and tiny dark emerald pine needles",
+    "wood": "light snowy white frost and patches of glowing lime green cursed moss on wood",
+    "cave": "glowing lime green magical moss and icy dark emerald crystal crust"
+  },
+  "tilesets": {
+    "snow_ground": {
+      "id": "c86e31dc-d6fe-449b-a20f-c817705b335a",
+      "name": "Grinch Village - Snowy Cobblestone Ground"
+    },
+    "wood_platform": {
+      "id": "375399ea-e578-4d96-a1b2-58220b6d01c1",
+      "name": "Grinch Village - Cursed Wooden Platforms"
+    },
+    "cave_rock": {
+      "id": "9a6562f9-80a9-4185-ba8a-0783d821237c",
+      "name": "Grinch Village - Secret Cave Rock"
+    }
+  },
+  "panoramas": {
+    "grinch_village_panorama_3x1": {
+      "job_id": "d0c06a44-addd-4f65-8087-49f8aa21320f",
+      "saved": true,
+      "path": "/Users/yxnnxriel/PROG/Shift-Projet/Hackaton/assets/levels/grinch_village/grinch_village_panorama_3x1.png",
+      "raw": "status: completed\nid: d0c06a44-addd-4f65-8087-49f8aa21320f\njob_id: d0c06a44-addd-4f65-8087-49f8aa21320f\nframes: 1\ntransparent: no \u2014 every pixel is opaque. If this was create_image_pixflux with no_background, that is by design above 40,000px of area (a flat background colour; a retry at this size won't change it): its submit receipt gives the free pixelart_workbench step that keys the colour out.\nasset_id: 915b2fd4-76b5-55b6-b228-826cc57f86a3\nasset_type: image\nasset_status: saved\ngallery: saved to your PixelLab gallery (pixellab.ai/create)\ncharged: 25 generations\ndownload: https://api.pixellab.ai/mcp/images/d0c06a44-addd-4f65-8087-49f8aa21320f/download"
+    },
+    "grinch_village_parallax_bg_3x1": {
+      "job_id": "f7604fab-c2a7-48c4-82df-df68096134d1",
+      "saved": true,
+      "path": "/Users/yxnnxriel/PROG/Shift-Projet/Hackaton/assets/levels/grinch_village/grinch_village_parallax_bg_3x1.png",
+      "raw": "status: completed\nid: f7604fab-c2a7-48c4-82df-df68096134d1\njob_id: f7604fab-c2a7-48c4-82df-df68096134d1\nframes: 1\ntransparent: no \u2014 every pixel is opaque. If this was create_image_pixflux with no_background, that is by design above 40,000px of area (a flat background colour; a retry at this size won't change it): its submit receipt gives the free pixelart_workbench step that keys the colour out.\nasset_id: 5de5d5fa-8e32-5241-8772-3eeceee961cc\nasset_type: image\nasset_status: saved\ngallery: saved to your PixelLab gallery (pixellab.ai/create)\ncharged: 25 generations\ndownload: https://api.pixellab.ai/mcp/images/f7604fab-c2a7-48c4-82df-df68096134d1/download"
+    }
+  },
+  "objects": {
+    "house_red": {
+      "id": "ff4589f5-ac64-4195-afcc-bfe936257e51",
+      "name": "Crooked Christmas House (Red)",
+      "saved": true,
+      "path": "/Users/yxnnxriel/PROG/Shift-Projet/Hackaton/assets/levels/grinch_village/objects/house_red.png"
+    },
+    "house_cursed": {
+      "id": "879b0647-6611-426a-a14a-3ceb44f3d404",
+      "name": "Crooked Christmas House (Cursed Emerald)",
+      "saved": true,
+      "path": "/Users/yxnnxriel/PROG/Shift-Projet/Hackaton/assets/levels/grinch_village/objects/house_cursed.png"
+    },
+    "twisted_tree": {
+      "id": "b334fd04-26e9-4eda-8e84-54672d80d4ce",
+      "name": "Twisted Snowy Pine Tree",
+      "saved": true,
+      "path": "/Users/yxnnxriel/PROG/Shift-Projet/Hackaton/assets/levels/grinch_village/objects/twisted_tree.png"
+    },
+    "green_lantern": {
+      "id": "52f08348-2438-4d43-addd-ed8efe1db3ad",
+      "name": "Glowing Green Magical Lantern",
+      "saved": true,
+      "path": "/Users/yxnnxriel/PROG/Shift-Projet/Hackaton/assets/levels/grinch_village/objects/green_lantern.png"
+    },
+    "wooden_ladder": {
+      "id": "eeb964c7-8acf-4ba3-aea6-045db097c834",
+      "name": "Wooden Climbing Ladder",
+      "saved": true,
+      "path": "/Users/yxnnxriel/PROG/Shift-Projet/Hackaton/assets/levels/grinch_village/objects/wooden_ladder.png"
+    },
+    "rope_bridge": {
+      "id": "c370939a-6dc6-45df-8b1c-076b78d1134c",
+      "name": "Suspended Rope Bridge",
+      "saved": true,
+      "path": "/Users/yxnnxriel/PROG/Shift-Projet/Hackaton/assets/levels/grinch_village/objects/rope_bridge.png"
+    },
+    "stolen_presents": {
+      "id": "5f391335-5e51-4a87-9f3c-d4fedf2fb292",
+      "name": "Stolen Presents and Empty Boxes",
+      "saved": true,
+      "path": "/Users/yxnnxriel/PROG/Shift-Projet/Hackaton/assets/levels/grinch_village/objects/stolen_presents.png"
+    },
+    "fake_present": {
+      "id": "ff55aba3-f759-402a-b1c2-93dd4a691de4",
+      "name": "Fake Cursed Present Trap",
+      "saved": true,
+      "path": "/Users/yxnnxriel/PROG/Shift-Projet/Hackaton/assets/levels/grinch_village/objects/fake_present.png"
+    },
+    "abandoned_sleigh": {
+      "id": "70b7462e-e896-4545-9944-abafd45619fc",
+      "name": "Abandoned Crooked Christmas Sleigh",
+      "saved": true,
+      "path": "/Users/yxnnxriel/PROG/Shift-Projet/Hackaton/assets/levels/grinch_village/objects/abandoned_sleigh.png"
+    },
+    "candy_cane": {
+      "id": "e27eaa5f-2592-4df0-a0f0-5cd5da94c654",
+      "name": "Crooked Candy Cane & Broken Ornaments",
+      "saved": true,
+      "path": "/Users/yxnnxriel/PROG/Shift-Projet/Hackaton/assets/levels/grinch_village/objects/candy_cane.png"
+    },
+    "thorny_vines": {
+      "id": "165c7eb2-edb6-4bde-ad05-b548a738564d",
+      "name": "Thorny Cursed Bramble Vines",
+      "saved": true,
+      "path": "/Users/yxnnxriel/PROG/Shift-Projet/Hackaton/assets/levels/grinch_village/objects/thorny_vines.png"
+    },
+    "exit_portal": {
+      "id": "d2a3318c-150a-4699-a494-67685aad2c63",
+      "name": "Glowing Green Magical Exit Portal",
+      "saved": true,
+      "path": "/Users/yxnnxriel/PROG/Shift-Projet/Hackaton/assets/levels/grinch_village/objects/exit_portal.png"
+    },
+    "magic_power": {
+      "id": "0dd79196-d957-4b8d-a552-c553eeedbd37",
+      "name": "Collectible Magical Power Crystal",
+      "saved": true,
+      "path": "/Users/yxnnxriel/PROG/Shift-Projet/Hackaton/assets/levels/grinch_village/objects/magic_power.png"
+    }
+  },
+  "placements_count": 58,
+  "exports": {
+    "godot": {
+      "urls": [
+        "https://api.pixellab.ai/maps/a3035549-6321-4974-80ed-0daaaab07fad/export?engine=godot"
+      ],
+      "downloaded": false,
+      "zip_path": "/Users/yxnnxriel/PROG/Shift-Projet/Hackaton/assets/levels/grinch_village/grinch_village_godot_export.zip"
+    },
+    "pixellab": {
+      "urls": [
+        "https://api.pixellab.ai/maps/a3035549-6321-4974-80ed-0daaaab07fad/export?engine=generic"
+      ],
+      "downloaded": true,
+      "zip_path": "/Users/yxnnxriel/PROG/Shift-Projet/Hackaton/assets/levels/grinch_village/grinch_village_pixellab_export.zip"
+    }
+  }
+}

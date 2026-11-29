@@ -1,0 +1,98 @@
+{
+  "name": "Grinch",
+  "source": "A_mischievous_green_furry_Grinch (autre compte PixelLab)",
+  "directions": [
+    "east",
+    "west"
+  ],
+  "scale": 0.5,
+  "animations": {
+    "idle": {
+      "src": "idle_breathing",
+      "fps": 8,
+      "loop": true
+    },
+    "walk": {
+      "src": "Walking",
+      "fps": 10,
+      "loop": true
+    },
+    "run": {
+      "src": "Running",
+      "fps": 13,
+      "loop": true
+    },
+    "jump": {
+      "src": "Jumping",
+      "fps": 12,
+      "loop": false,
+      "anchor": "anim",
+      "air": [
+        3,
+        6
+      ]
+    },
+    "land": {
+      "src": "Jumping",
+      "fps": 16,
+      "loop": false,
+      "from": 7,
+      "to": 8
+    },
+    "long_jump": {
+      "src": "Running_Jump",
+      "fps": 12,
+      "loop": false,
+      "anchor": "anim",
+      "air": [
+        1,
+        6
+      ]
+    },
+    "long_land": {
+      "src": "Running_Jump",
+      "fps": 16,
+      "loop": false,
+      "from": 7,
+      "to": 7
+    },
+    "crouch_walk": {
+      "src": "Crouched_walking",
+      "fps": 10,
+      "loop": true,
+      "directions": [
+        "west"
+      ]
+    },
+    "throw": {
+      "src": "Throw_Object",
+      "fps": 14,
+      "loop": false,
+      "release_frame": 3
+    },
+    "fall": {
+      "src": "Falling",
+      "fps": 14,
+      "loop": false
+    },
+    "pick_up": {
+      "src": "Picking_Up",
+      "fps": 12,
+      "loop": false,
+      "grab_frame": 2
+    },
+    "climb": {
+      "src": "Climbing",
+      "fps": 10,
+      "loop": true,
+      "directions": [
+        "north"
+      ]
+    }
+  },
+  "notes": [
+    "Marche accroupie : version ouest utilisée (la version est marchait debout), miroir pour l'est.",
+    "Walking et Running_Jump : générés vers l'est seulement (ouest = miroir)."
+  ],
+  "pixellab_account": "pixellab2"
+}

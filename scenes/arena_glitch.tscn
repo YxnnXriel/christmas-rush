@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/race.gd" id="1_race"]
+
+[node name="ArenaGlitch" type="Node2D"]
+script = ExtResource("1_race")
+map_folder = "res://assets/maps/glitch_toy_factory"
+arena = true
+title = "Usine à jouets de Glitch"
+spawn_cols = Array[int]([9, 19, 28, 38])
+min_zoom = 1.0
+max_zoom = 1.6
+char_size = 1.4
+door_cols = Vector2i(5, 42)
+bg_scale = 3.0
+item_scale = 2.0
+ground_items = 8
+box_every = 5.0
+max_boxes = 3
+pad_color = Color(0.45, 1, 0.35, 1)
+platform_tint = Color(1.15, 1.1, 1.15, 1)
+bg_tint = Color(0.72, 0.7, 0.8, 1)
+level_number = 3

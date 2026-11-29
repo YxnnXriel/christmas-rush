@@ -1,0 +1,30 @@
+{
+  "arena_name": "The Grinch's Cursed Arena",
+  "map_id": "a3035549-6321-4974-80ed-0daaaab07fad",
+  "grid_size_tiles": [
+    60,
+    30
+  ],
+  "tile_size_px": 32,
+  "world_size_px": [
+    1920,
+    960
+  ],
+  "tiers": 4,
+  "bfs_jump_reachable_100pct": true,
+  "zero_seams": true,
+  "zero_overlaps": true,
+  "placements_count": 27,
+  "landmarks": {
+    "summit": "Ancient Snowy Stone Archway (x=30, y=8)",
+    "west_cliff": "Grinch Bell Watchtower (x=5, y=14)",
+    "east_cliff": "Giant Snowy Treehouse Canopy (x=54, y=14)",
+    "center_upper": "Open Aerial Combat Deck (x=23..36, y=14)",
+    "grand_plaza": "Grand Illuminated Christmas Tree + Red & Emerald Houses (x=18..41, y=20)",
+    "west_terrace": "Christmas Market Kiosk & Garland Arch (x=0..14, y=20)",
+    "east_terrace": "Abandoned Sleigh & Christmas Snowman (x=45..59, y=20)",
+    "lower_valley": "Open Glowing Cavern + Quiet Hamlet Cottages (y=26..27)"
+  },
+  "preview_image": "/Users/yxnnxriel/PROG/Shift-Projet/Hackaton/assets/levels/grinch_arena/grinch_arena_assembled_preview.png",
+  "export_zip": "/Users/yxnnxriel/PROG/Shift-Projet/Hackaton/assets/levels/grinch_arena/grinch_arena_pixellab_export.zip"
+}
